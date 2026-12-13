@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codeline Digital – Websites for businesses in Harare</title>
+<meta name="description" content="Codeline Digital builds websites for businesses in Harare, from first sketch to going live. App development coming soon. WhatsApp or call 0776103133.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,800;1,800;1,900&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14181f;--navy:#1f3a5f;--red:#c8102e;--bg:#f4f5f7;--line:#d3d8e0;--mut:#555d6b;--wa:#1faa59}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 "Public Sans",system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+img{max-width:100%;display:block}a{color:inherit}
+h1,h2,h3{font-family:Archivo,"Helvetica Neue",Arial,sans-serif;font-style:italic;font-weight:900;line-height:1.05;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{display:flex;align-items:center;gap:26px;height:68px}
+.nav img{height:34px}.nav nav{margin-left:auto;display:flex;gap:22px;font-size:15px;font-weight:600}
+.nav nav a{text-decoration:none;color:var(--mut)}.nav nav a:hover{color:var(--ink)}
+.btn{display:inline-block;padding:13px 22px;font:700 16px Archivo,Arial,sans-serif;text-decoration:none;border-radius:3px;background:var(--wa);color:#fff;border:2px solid var(--wa)}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.sm{padding:9px 16px;font-size:15px}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:center;padding:56px 0 64px}
+.hero h1{font-size:clamp(38px,6vw,68px);color:var(--ink)}
+.hero h1::after{content:"";display:block;width:132px;height:9px;background:var(--red);transform:skewX(-24deg);margin:22px 0 0 6px}
+.hero p{max-width:34em;color:var(--mut);margin:24px 0 28px;font-size:19px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero figure{margin:0;clip-path:polygon(9% 0,100% 0,100% 100%,0 100%);background:var(--navy)}
+.hero img{aspect-ratio:4/3.3;object-fit:cover;object-position:60% 50%;width:100%}
+section{padding:72px 0}
+h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:12px}
+.lead{color:var(--mut);max-width:38em;margin:0 0 34px}
+.row{display:grid;grid-template-columns:220px 1fr 130px;align-items:baseline;gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+.row:last-of-type{border-bottom:1px solid var(--line)}
+.row h3{font-size:24px}.row p{margin:0;color:var(--mut);max-width:40em}
+.row small{display:block;font:600 13px "Public Sans",Arial,sans-serif;font-style:normal;color:var(--red);margin-top:4px}
+.price{font:900 italic 34px/1 Archivo,Arial,sans-serif;color:var(--navy);text-align:right}.price em{font:600 13px "Public Sans",Arial,sans-serif;font-style:normal;color:var(--mut)}
+.sub{font-size:28px;margin:44px 0 8px}.scroll{overflow-x:auto}
+.cmp{width:100%;border-collapse:collapse;background:#fff;font-size:16px}
+.cmp th,.cmp td{text-align:left;padding:13px 16px;border:1px solid var(--line);vertical-align:top}
+.cmp thead th{font:800 italic 17px Archivo,Arial,sans-serif;background:var(--navy);color:#fff;border-color:var(--navy)}
+.cmp tbody th{font-weight:600;width:22%;background:var(--bg)}
+.note{margin-top:26px;font-weight:600}
+.flow{background:#fff}
+.flow figure{margin:0 0 36px;border:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;border-top:4px solid var(--red);padding-top:14px}
+.steps li::before{content:counter(s);font:900 italic 34px Archivo,Arial,sans-serif;color:var(--navy)}
+.steps b{display:block;font-family:Archivo,Arial,sans-serif;font-size:19px;margin:2px 0 4px}
+.steps span{color:var(--mut);font-size:15.5px}
+.apps{background:var(--navy);color:#fff}
+.apps .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+.apps p{color:#d6deea;max-width:32em;margin:0 0 26px}
+.apps .tag{display:inline-block;background:var(--red);color:#fff;font:800 italic 15px Archivo,Arial,sans-serif;padding:5px 14px;margin-bottom:18px;transform:skewX(-14deg)}
+.apps figure{margin:0;border:6px solid #fff}
+.apps .btn.alt{color:#fff;border-color:#fff}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about figure{margin:0}.about img{aspect-ratio:1/1;object-fit:cover;object-position:78% 40%;width:100%}
+.about p{color:var(--mut);max-width:32em}
+.contact{background:var(--ink);color:#fff;text-align:left}
+.contact a.num{display:block;font:900 italic clamp(40px,9vw,92px)/1 Archivo,Arial,sans-serif;text-decoration:none;margin:14px 0 26px}
+.contact p{color:#c4cad5;margin:0 0 6px}
+.contact .btn.alt{color:#fff;border-color:#fff}
+footer{background:var(--ink);color:#8d95a3;font-size:14px;padding:0 0 28px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:9;box-shadow:0 4px 14px rgba(0,0,0,.28)}
+@media(max-width:820px){.nav nav{display:none}.nav .btn{margin-left:auto}
+.hero,.apps .grid,.about{grid-template-columns:1fr}.hero{padding-top:34px}.hero figure{clip-path:none}
+.row{grid-template-columns:1fr;gap:6px}.price{text-align:left}.steps{grid-template-columns:1fr 1fr}section{padding:54px 0}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+
+section{scroll-margin-top:76px}
+.ptoggle{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;padding:20px 24px;background:var(--navy);color:#fff;border:0;border-radius:3px;font:900 italic 22px Archivo,Arial,sans-serif;cursor:pointer;text-align:left}
+.ptoggle i{width:12px;height:12px;border-right:4px solid #fff;border-bottom:4px solid #fff;transform:rotate(45deg);margin-top:-6px;transition:transform .2s;flex:none}
+.ptoggle.open i{transform:rotate(-135deg);margin-top:6px}
+.ppanel{margin-top:22px}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.card{position:relative;background:#fff;border:1px solid var(--line);border-top:5px solid var(--navy);padding:26px 22px 24px;display:flex;flex-direction:column}
+.card.hot{border-top-color:var(--red);box-shadow:0 8px 24px rgba(20,24,31,.12)}
+.card h3{font-size:28px}.card .tag2{margin:4px 0 12px;color:var(--red);font-weight:600;font-size:14px}
+.card .price{display:block;text-align:left;font-size:46px;margin-bottom:14px}
+.card p{margin:0 0 12px;color:var(--mut);font-size:16px}
+.card ul{margin:0 0 14px;padding-left:20px;font-size:15.5px}.card li{margin:3px 0}
+.card .why{background:var(--bg);padding:12px 14px;border-left:4px solid var(--navy);color:var(--ink);margin-top:auto;font-size:15px}
+.card .why strong{display:block;font:800 italic 14px Archivo,Arial,sans-serif;color:var(--navy);margin-bottom:2px}
+.card .btn{text-align:center;margin-top:16px}
+.pop{position:absolute;top:-14px;right:16px;background:var(--red);color:#fff;font:800 italic 13px Archivo,Arial,sans-serif;padding:4px 12px;transform:skewX(-14deg)}
+@media(max-width:820px){.pgrid{grid-template-columns:1fr}}
+
+/* ---- bolder look ---- */
+body{background:#fff}
+header{border-bottom:3px solid var(--red)}
+.herobg{position:relative;overflow:hidden;background:#0e1117;color:#fff;clip-path:polygon(0 0,100% 0,100% 93%,0 100%);margin-bottom:-1px}
+.herobg::before{content:"CLD";position:absolute;right:-2%;top:-4%;font:900 italic clamp(220px,34vw,520px)/1 Archivo,Arial,sans-serif;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.1);pointer-events:none}
+.hero{position:relative;z-index:1;padding:64px 22px 124px}
+.hero h1{color:#fff;font-size:clamp(42px,8.4vw,96px);letter-spacing:-.02em;animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.hero p{color:#c7cdd8}
+.hero .btn.alt{color:#fff;border-color:#fff}
+.hero figure{background:var(--red);animation:slide .8s .15s cubic-bezier(.2,.7,.2,1) both}
+.hero figure img{clip-path:polygon(15% 0,100% 0,100% 100%,5% 100%)}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+@keyframes slide{from{opacity:0;transform:translateX(40px)}}
+@media(prefers-reduced-motion:reduce){.hero h1,.hero figure{animation:none}html{scroll-behavior:auto}}
+#prices{background:#fff;padding-top:40px}
+.ptoggle{background:var(--red);font-size:24px;padding:24px 28px;box-shadow:6px 6px 0 var(--ink)}
+.card{background:#0e1117;color:#fff;border:0;border-top:6px solid #3a4660}
+.card.hot{border-top-color:var(--red);box-shadow:0 0 0 3px var(--red)}
+.card h3,.card .price{color:#fff}
+.card p,.card li{color:#c9cfdb}
+.card .tag2{color:#ff7683}
+.card .why{background:rgba(255,255,255,.07);border-left-color:var(--red);color:#e8ebf1}
+.card .why strong{color:#fff}
+.card .btn.alt{color:#fff;border-color:#fff}
+@media(min-width:821px){.card.hot{transform:translateY(-14px)}}
+.flow{background:#eef0f4}
+.steps li{background:#fff;padding:16px 18px 20px;border-top:5px solid var(--red)}
+.steps li::before{font-size:48px;color:var(--red)}
+.apps{background:linear-gradient(135deg,#1f3a5f 0%,#0e1117 100%)}
+.contact{position:relative;overflow:hidden}
+.contact .wrap{position:relative;z-index:1}
+.contact::before{content:"";position:absolute;right:-6%;top:0;bottom:0;width:30%;background:var(--red);transform:skewX(-14deg)}
+@media(max-width:820px){.hero{padding:34px 22px 96px}.hero figure img{clip-path:none}.contact::before{width:18%;right:-8%}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a href="#top"><img src="images/logo.png" alt="Codeline Digital"></a>
+<nav><a href="#prices">Prices</a><a href="#how">How it works</a><a href="#apps">Apps</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="btn sm" href="https://wa.me/263776103133?text=Hi%20Anderson%2C%20I%27d%20like%20a%20website%20for%20my%20business." >WhatsApp me</a>
+</div></header>
+
+<main id="top">
+<div class="herobg"><div class="wrap hero">
+<div>
+<h1>A website that brings you customers.</h1>
+<p>I design and build websites for businesses in Harare and beyond, from the first sketch to the day you go live. Websites start at $80. Apps are coming soon.</p>
+<div class="cta">
+<a class="btn" href="https://wa.me/263776103133?text=Hi%20Anderson%2C%20I%27d%20like%20a%20website%20for%20my%20business.">Chat on WhatsApp</a>
+<a class="btn alt" href="tel:+263776103133">Call 0776 103 133</a>
+</div></div>
+<figure><img src="images/hero-workspace.jpg" alt="A web developer working at a desk with code on a laptop and a finished website on the monitor"></figure>
+</div></div>
+
+<section id="prices"><div class="wrap">
+<h2>Prices</h2>
+<p class="lead">Simple prices, told to you before you decide. Pay half to start and the rest when your site goes live.</p>
+<button type="button" class="ptoggle" id="ptoggle" aria-expanded="false" aria-controls="ppanel"><span>Tap to see the three packages</span><i aria-hidden="true"></i></button>
+<div id="ppanel" class="ppanel" hidden>
+<div class="pgrid">
+<article class="card">
+<h3>Standard</h3><p class="tag2">Your shop window on the phone</p>
+<b class="price">$80</b>
+<p>One page that shows who you are and what you sell. Customers see your photos, find you on the map and tap one button to message you on WhatsApp.</p>
+<ul><li>1 page</li><li>Your photos</li><li>WhatsApp button</li><li>Map</li><li>Your own web address</li></ul>
+<p class="why"><strong>Why this price</strong> It is the simplest build: one page, set up once, with your own web address included. That keeps it the lowest price and gets you from no website to a proper one in about 3 to 5 days.</p>
+<a class="btn alt sm" href="https://wa.me/263776103133?text=Hi%20Anderson%2C%20I%27d%20like%20the%20Standard%20package.">Choose Standard</a>
+</article>
+<article class="card hot">
+<span class="pop">Most popular</span>
+<h3>Plus</h3><p class="tag2">Enquiries arrive ready to answer</p>
+<b class="price">$120</b>
+<p>Up to 5 pages, a price list, and a booking or quote form. When a customer fills it in, their name, what they need and the date land straight in your WhatsApp, so you stop asking the same questions every time.</p>
+<ul><li>Up to 5 pages</li><li>Price list</li><li>Booking or quote form to WhatsApp</li><li>Your own web address</li></ul>
+<p class="why"><strong>Why this price</strong> There is more to build: up to five pages and a form that takes enquiries for you while you are busy. Ready in about 5 to 7 days.</p>
+<a class="btn sm" href="https://wa.me/263776103133?text=Hi%20Anderson%2C%20I%27d%20like%20the%20Plus%20package.">Choose Plus</a>
+</article>
+<article class="card">
+<h3>Premium</h3><p class="tag2">A site you run yourself</p>
+<b class="price">$220</b>
+<p>Up to 8 pages. You change your own prices and photos without calling me, see how many people visit, take deposits online and keep customer details saved so you can look them up later.</p>
+<ul><li>Up to 8 pages</li><li>Change your own prices and photos</li><li>Visitor numbers</li><li>Online deposits and saved customer details</li><li>First month of care free</li><li>Your own web address</li></ul>
+<p class="why"><strong>Why this price</strong> It is the biggest build: the most pages, tools to manage the site yourself, online deposits and a free month of care. Ready in about 10 to 14 days.</p>
+<a class="btn alt sm" href="https://wa.me/263776103133?text=Hi%20Anderson%2C%20I%27d%20like%20the%20Premium%20package.">Choose Premium</a>
+</article>
+</div>
+<div class="row" style="margin-top:34px"><h3>Monthly care <small>Optional</small></h3><p>I keep your site safe, make backups and do small changes, like a service for your car.</p><b class="price">$10 to $35<br><em>a month</em></b></div>
+<p class="note">Every package includes your own web address, like yourbusiness.co.zw, for the first year. From the second year it costs $40 a year, and I remind you before it is due. Online deposits and saved customer details on Standard and Plus are extra, and I tell you the price first.</p>
+<p class="note" style="margin-top:8px">Not sure which one? Message me what your business does and I’ll recommend one.</p>
+</div>
+</div></section>
+
+<section id="how" class="flow"><div class="wrap">
+<h2>From idea to a live website</h2>
+<p class="lead">I plan on paper first, then build in code, then launch. You see the work at every stage.</p>
+<figure><img src="images/workflow.jpg" alt="Two workflows: app development from idea to sketches to launch, and web development from idea to code to finished website" loading="lazy"></figure>
+<ol class="steps">
+<li><b>Send me your photos and details</b><span>On WhatsApp, with what you sell and who your customers are.</span></li>
+<li><b>Pay half to start</b><span>EcoCash or cash. You get a receipt.</span></li>
+<li><b>I build it, you check it</b><span>I sketch and build, and we fix anything you want changed.</span></li>
+<li><b>Pay the rest, go live</b><span>Your site goes live and customers can find you.</span></li>
+</ol></div></section>
+
+<section id="apps" class="apps"><div class="wrap grid">
+<div>
+<span class="tag">Coming soon</span>
+<h2>Mobile apps are next</h2>
+<p>I’m getting ready to build apps too: sketches, screens, then a working app on your phone. Tell me your idea now and I’ll keep you first in line.</p>
+<a class="btn alt" href="https://wa.me/263776103133?text=Hi%20Anderson%2C%20I%20have%20an%20app%20idea.">Send me your app idea</a>
+</div>
+<figure><img src="images/app-sketches.jpg" alt="App sketches in a notebook and on a tablet, next to two phones showing a finished dashboard app" loading="lazy"></figure>
+</div></section>
+
+<section id="about"><div class="wrap about">
+<figure><img src="images/about-anderson.jpg" alt="A web developer in a suit typing at a desk with a laptop, a monitor and a phone" loading="lazy"></figure>
+<div>
+<h2>Hi, I’m Anderson</h2>
+<p>I’m a web developer in Harare. When you work with Codeline Digital you deal with me directly, from your first message to launch day and after.</p>
+<p>You get a receipt for every payment, and you always know what you have paid and what is left.</p>
+</div></div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2>Let’s build yours</h2>
+<a class="num" href="tel:+263776103133">0776 103 133</a>
+<p>Call or WhatsApp, the same number.</p>
+<p>Harare, Zimbabwe</p>
+<div class="cta" style="margin-top:24px">
+<a class="btn" href="https://wa.me/263776103133?text=Hi%20Anderson%2C%20I%27d%20like%20a%20website%20for%20my%20business.">Chat on WhatsApp</a>
+<a class="btn alt" href="tel:+263776103133">Call now</a>
+</div></div></section>
+</main>
+<footer><div class="wrap">© 2026 Codeline Digital, Harare, Zimbabwe</div></footer>
+<a class="btn fab" href="https://wa.me/263776103133?text=Hi%20Anderson%2C%20I%27d%20like%20a%20website%20for%20my%20business.">WhatsApp</a>
+<script>
+(function(){var b=document.getElementById('ptoggle'),p=document.getElementById('ppanel');
+function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');b.classList.toggle('open',o);b.firstElementChild.textContent=o?'Hide the packages':'Tap to see the three packages';}
+b.addEventListener('click',function(){set(p.hidden);});
+document.querySelectorAll('a[href="#prices"]').forEach(function(a){a.addEventListener('click',function(){set(true);});});
+function chk(){if(location.hash==='#prices'){set(true);}}
+window.addEventListener('hashchange',chk);chk();})();
+</script>
+</body>
+</html>
